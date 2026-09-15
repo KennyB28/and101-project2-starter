@@ -1,46 +1,49 @@
-# Project 2 - Kotlin Debug-a-thon
+# AND101 Project 2 - Kotlin Debug-a-thon
 
 Submitted by: **Kenny Benton Jr.**
 
-## Description
+Time spent: **6** hours spent in total
 
-This project involved debugging and fixing 6 broken Kotlin Activities in an Android app. Each challenge had a different type of bug that needed to be identified and corrected.
+## Summary
 
-## Completed User Stories
+**Kotlin Debug-a-thon** is an android app that was riddled with some pretty nasty Kotlin bugs. With those gone, it's a collection of interactive challenges demonstrating different types of runtime exceptions and how to fix them!
 
-### Required Features
-- [x] Challenge 0: Hello World - Fixed ClassCastException
-- [x] Challenge 1: Number Sum (2 + 2) - Fixed String to Integer casting
-- [x] Challenge 2: Current Day - Fixed Resources NotFoundException
-- [x] Challenge 3: Random Color - Fixed infinite recursion/stack overflow
-- [x] Challenge 4: Print List - Fixed ArrayIndexOutOfBoundsException
-- [x] Challenge 5: Favorite Number - Fixed NullPointerException
+If I had to describe this project in three (3) emojis, they would be: **🐛 🔧 ✅**
 
-## Video Walkthrough
+## Application Features
 
-Here's a walkthrough of all 6 challenges working correctly:
+The following REQUIRED features are completed:
+
+- [x] 👋 Debug and fix navigation to Hello World activity
+- [x] 4️⃣ Debug and fix Number Sum (2 + 2) activity
+- [x] 📅 Debug and fix Current Day activity 
+- [x] 🌈 Debug and fix behavior of Random Color activity
+- [x] 🗒️ Debug and fix Print List activity
+- [x] 💯 Debug and fix Favorite Number activity
+
+The following STRETCH features are implemented:
+
+- [ ] None implemented
+
+The following EXTRA features are implemented:
+
+- [ ] None added
+
+## Video Demo
+
+Here's a video / GIF that demos all of the app's implemented features:
 
 [Video Walkthrough](https://drive.google.com/file/d/1z-26gqKURxSzzwxxao6v6hh1sU6YKUJc/view?usp=sharing)
 
-## Bug Fixes Summary
-
-**Challenge 0 - Hello World:** Changed `404 as Context` to `this` to fix ClassCastException
-**Challenge 1 - Number Sum:** Changed `"2" as Int` to `"2".toInt()` to properly convert String to Int
-**Challenge 2 - Current Day:** Changed `getString(getDayOfMonth())` to `getDayOfMonth().toString()` to fix Resources error
-**Challenge 3 - Random Color:** Removed recursive `getRandomColor()` call to fix infinite loop
-**Challenge 4 - Print List:** Changed loop condition from `0 until words.size + 1` to `0 until words.size` to fix array bounds
-**Challenge 5 - Favorite Number:** Changed `null!!` to `15` to fix NullPointerException
+Video created with **Google Drive**
 
 ## Notes
 
-- Practiced debugging techniques by identifying and fixing different types of runtime exceptions
-- Learned common Kotlin/Android mistakes and how to resolve them
-- Each fix required understanding the root cause of the error before implementing the solution
+This project taught me valuable debugging skills by having me identify and fix different types of Kotlin runtime exceptions. I learned the importance of understanding error messages and stack traces to pinpoint the root cause of bugs. Each challenge reinforced different concepts like type casting, array bounds, null safety, and recursion limits.
 
 ## License
 
-```
-Copyright [2026] [Kenny Benton Jr.]
+Copyright 2026 Kenny Benton Jr.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -53,4 +56,3 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
-```
